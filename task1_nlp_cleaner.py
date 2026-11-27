@@ -29,6 +29,14 @@ def clean_tickets(tickets):
 STOP_WORDS = {"the", "is", "on", "and", "do", "i", "my", "to",
               "from", "or", "can", "how", "what", "after"}
 
+def stem(word):
+    if len(word) > 5 and word.endswith("ing"):
+        return word[:-3]
+    if len(word) > 4 and word.endswith("ed"):
+        return word[:-2]
+    if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+        return word[:-1]
+    return word
 
 def preprocess_text(text):
     #lowercase the text (remember: assign the result)
@@ -39,7 +47,7 @@ def preprocess_text(text):
     words = text.split()
     #keep only words that are NOT in STOP_WORDS
     #(a list comprehension, or a for loop with an if)
-    return [w for w in words if w not in STOP_WORDS]
+    return [stem(w) for w in words if w not in STOP_WORDS]
 
 def analyze_tickets(cleaned_tickets):
     category_counts = Counter()
