@@ -22,7 +22,7 @@
       "remote",
       "work",
       "wfh",
-      "days"
+      "day"
     ]
   },
   {
@@ -33,9 +33,9 @@
     "tokens": [
       "laptop",
       "screen",
-      "flickering",
+      "flicker",
       "latest",
-      "windows",
+      "window",
       "update"
     ]
   },
@@ -50,7 +50,7 @@
       "meal",
       "expense",
       "reimbursement",
-      "receipts"
+      "receipt"
     ]
   },
   {
@@ -63,10 +63,10 @@
       "paid",
       "sick",
       "leave",
-      "days",
-      "interns",
+      "day",
+      "intern",
       "fulltime",
-      "employees",
+      "employee",
       "get"
     ]
   },
